@@ -1,0 +1,190 @@
+15:25:57 • Target language : Gujarati
+15:25:57 • Prompt file     : Gujarati_Prompt.txt
+15:25:57 • Source file     : Josh Chapter 13 - source MTT (18 rows).docx
+15:25:57 • Output          : /Users/kristilamin/University/Labs VS Code/Program MKR/Files/Gujarati_Josh Chapter 13 - source MTT (18 rows).docx
+15:25:57 • Glossary mode   : tokens
+15:25:57 • AI provider     : OpenAI (GPT) — model gpt-6-sol
+15:25:57 • Checking API availability…
+15:25:58   ✓ API reachable — continuing
+15:25:58 • Bible references in source: 2 — main book: Joshua (from file name)
+15:25:58 • Bible verses: 2 link(s) (1691/GUJOVBSI) → Josh Chapter 13 - source MTT (18 rows)_Gujarati_links.txt
+15:25:58 • Building system prompt…
+15:25:58 • Main Bible Book : 'Joshua' — replaced 0 occurrence(s) of '1 Timothy' in prompt
+15:25:58 • Loaded 66 Bible book names from 'Gujarati_BibleBooksList.xlsx' (with English lookup columns)
+15:25:58 • Expanded 2 link(s) -> 8 individual verse(s)
+15:25:58 • Fetching 8 Bible verse(s) via HTTP...
+15:25:58   • Headless browser ready
+15:26:00   ✓ JOS.13.1: અને યહોશુઆ ઘરડો ને વયોવૃદ્ધ થયો. અને યહોવાએ તેને કહ્યું, “તુ...
+15:26:00   ✓ JOS.13.2: જે ભૂમિ હજી બાકી રહી છે તે આ છે: એટલે પલિસ્તીઓનો ને ગશૂરીઓનો...
+15:26:00   ✓ JOS.13.3: મિસરની આગળના શિહોરથી તે ઉત્તરમાં એક્રોનની હદ સુધી [જે ભૂમિ] ...
+15:26:00   ✓ JOS.13.4: વળી દક્ષિણે આવ્વીઓ પણ; કનાનીઓનો આખો દેશ, ને સિદોનીઓનું મારા ...
+15:26:01   ✓ JOS.13.5: અને ગબાલીઓનો દેશ, ને પૂર્વ તરફ આખો લબાનોન, એટલે હેર્મોન પર્વ...
+15:26:01   ✓ JOS.13.6: અને લબાનોનથી તે મિસ્રેફોથ-માઈમ સુધીના પહાડી પ્રદેશના બધા રહે...
+15:26:01   ✓ JOS.13.7: તો હવે નવ કુળોને તથા મનાશ્શાના અર્ધકુળને વતન થવા માટે આ દેશન...
+15:26:01   ✓ 1SA.27.8: દાઉદ તથા તેના માણસો ત્યાંથી નીકળીને ગશૂરીઓ, ગિર્ઝીઓ તથા અમાલ...
+15:26:01 • Glossary loaded (bilingual): 911 terms
+15:26:02 • Glossary reference block injected into cached system prompt (~149 tokens)
+15:26:02 • Translating Josh Chapter 13 - source MTT (18 rows).docx…
+15:26:02 • Post-translation fixups: language tag → gu-IN (complex script), font → Shruti [cs], complex bold/italic mirroring ON
+15:26:02   ⏭ Skipping (already translated): '%%BOLD%%en_Josh_CST_Chapter 13.docxCAUTION: Do not change se'
+15:26:02   → 19 rows to translate in batches of 5 (language: Gujarati)
+15:26:02   [BATCH 1–5/19]
+15:26:13     💾 Cache MISS — prompt prefix will be cached for next batch
+15:26:14     ✓ Row 1: '%%BOLD%%English%%/BOLD%%'
+15:26:14     ✓ Row 2: '%%BOLD%%Chapter 13%%/BOLD%%'
+15:26:14     ✓ Row 3: 'The dividing of Canaan'
+15:26:14     ✓ Row 4: 'Chapter 12 concludes the second of two sections of'
+15:26:14     ✓ Row 5: 'Chapters 13 through 21 are noteworthy for several '
+15:26:14   [BATCH 6–10/19]
+15:26:21     💾 Cache HIT  — 6,642 prompt tokens read from cache
+15:26:21     ✓ Row 6: 'In terms of subject matter, no more battles are re'
+15:26:21     ✓ Row 7: '[1] David M. Howard, Jr., %%ITALIC%%Joshua,%%/ITAL'
+15:26:21     ⮕ Missed: David, Joshua
+15:26:21     ✓ Row 8: 'The details of Israel’s in heritance are themselve'
+15:26:21     ✓ Row 9: '[1] Thomas V. Brisco, %%ITALIC%%Holman Bible Atlas'
+15:26:21     ⮕ Missed: Bible, Thomas
+15:26:21     ✓ Row 10: '[1] James Burton Coffman, %%ITALIC%%Joshua %%/ITAL'
+15:26:21     ⮕ Missed: James, Joshua
+15:26:21   [BATCH 11–15/19]
+15:26:33     💾 Cache HIT  — 6,642 prompt tokens read from cache
+15:26:33     ✓ Row 11: 'Critics do not accept these lists as having origin'
+15:26:33     ✓ Row 12: 'This incompleteness, particularly in the territori'
+15:26:33     ✓ Row 13: '[1] C. F. Keil and F. Delitzsch, %%ITALIC%%Comment'
+15:26:33     ⮕ Missed: Old Testament, Joshua
+15:26:33     ✓ Row 14: '%%BOLD%%JOSHUA’S COMMISSION TO DIVIDE THE LAND (13'
+15:26:33     ✓ Row 15: 'Joshua 13:1–7 emphasizes that “God \\[is] the great'
+15:26:34   [BATCH 16–19/19]
+15:26:53 ⛔ Stop requested…
+15:26:56     💾 Cache MISS — prompt prefix will be cached for next batch
+15:26:56     ✓ Row 16: '[1] Howard, 292.'
+15:26:56     ✓ Row 17: '%%BOLD%%God’s Instructions Concerning the Land Sti'
+15:26:56     ✓ Row 18: '%%BOLD%%%%SUPER%%1%%/SUPER%%%%/BOLD%%%%BOLD%%Now J'
+15:26:56     ⮕ Missed: Israel
+15:26:56     ✓ Row 19: '%%BOLD%%[1}Verses 1–3. %%/BOLD%%{2]Reference to Jo'
+15:26:57 ✓ Saved: Gujarati_Josh Chapter 13 - source MTT (18 rows).docx
+15:26:57 • API usage (OpenAI (GPT), gpt-6-sol): 4 call(s), prompt tokens 28,670 (of them cached 13,284), completion tokens 5,135
+15:26:57 • Total time: 0 min 59 s
+15:27:08 • Target language : Gujarati
+15:27:08 • Prompt file     : Gujarati_Prompt.txt
+15:27:08 • Source file     : Josh Chapter 13 - source MTT (18 rows).docx
+15:27:08 • Output          : /Users/kristilamin/University/Labs VS Code/Program MKR/Files/Gujarati_Josh Chapter 13 - source MTT (18 rows).docx
+15:27:08 • Glossary mode   : tokens
+15:27:08 • AI provider     : OpenAI (GPT) — model gpt-6-sol
+15:27:08 • Checking API availability…
+15:27:08   ✓ API reachable — continuing
+15:27:08 • Bible references in source: 2 — main book: Joshua (from file name)
+15:27:08 • Bible verses: using existing links file → Josh Chapter 13 - source MTT (18 rows)_Gujarati_links.txt
+15:27:08 • Building system prompt…
+15:27:08 • Main Bible Book : 'Joshua' — replaced 0 occurrence(s) of '1 Timothy' in prompt
+15:27:09 • Loaded 66 Bible book names from 'Gujarati_BibleBooksList.xlsx' (with English lookup columns)
+15:27:09 • Expanded 2 link(s) -> 8 individual verse(s)
+15:27:09 • Fetching 8 Bible verse(s) via HTTP...
+15:27:09   • Headless browser ready
+15:27:10   ✓ JOS.13.1: અને યહોશુઆ ઘરડો ને વયોવૃદ્ધ થયો. અને યહોવાએ તેને કહ્યું, “તુ...
+15:27:10   ✓ JOS.13.2: જે ભૂમિ હજી બાકી રહી છે તે આ છે: એટલે પલિસ્તીઓનો ને ગશૂરીઓનો...
+15:27:10   ✓ JOS.13.3: મિસરની આગળના શિહોરથી તે ઉત્તરમાં એક્રોનની હદ સુધી [જે ભૂમિ] ...
+15:27:10   ✓ JOS.13.4: વળી દક્ષિણે આવ્વીઓ પણ; કનાનીઓનો આખો દેશ, ને સિદોનીઓનું મારા ...
+15:27:11   ✓ JOS.13.5: અને ગબાલીઓનો દેશ, ને પૂર્વ તરફ આખો લબાનોન, એટલે હેર્મોન પર્વ...
+15:27:11   ✓ JOS.13.6: અને લબાનોનથી તે મિસ્રેફોથ-માઈમ સુધીના પહાડી પ્રદેશના બધા રહે...
+15:27:11   ✓ JOS.13.7: તો હવે નવ કુળોને તથા મનાશ્શાના અર્ધકુળને વતન થવા માટે આ દેશન...
+15:27:11   ✓ 1SA.27.8: દાઉદ તથા તેના માણસો ત્યાંથી નીકળીને ગશૂરીઓ, ગિર્ઝીઓ તથા અમાલ...
+15:27:11 • Glossary loaded (bilingual): 911 terms
+15:27:12 • Glossary reference block injected into cached system prompt (~149 tokens)
+15:27:12 • Translating Josh Chapter 13 - source MTT (18 rows).docx…
+15:27:12 • Post-translation fixups: language tag → gu-IN (complex script), font → Shruti [cs], complex bold/italic mirroring ON
+15:27:12   ⏭ Skipping (already translated): '%%BOLD%%en_Josh_CST_Chapter 13.docxCAUTION: Do not change se'
+15:27:12   → 19 rows to translate in batches of 5 (language: Gujarati)
+15:27:12   [BATCH 1–5/19]
+15:27:23     💾 Cache HIT  — 7,117 prompt tokens read from cache
+15:27:23     ✓ Row 1: '%%BOLD%%English%%/BOLD%%'
+15:27:23     ✓ Row 2: '%%BOLD%%Chapter 13%%/BOLD%%'
+15:27:23     ✓ Row 3: 'The dividing of Canaan'
+15:27:23     ✓ Row 4: 'Chapter 12 concludes the second of two sections of'
+15:27:23     ✓ Row 5: 'Chapters 13 through 21 are noteworthy for several '
+15:27:23   [BATCH 6–10/19]
+15:27:31     💾 Cache HIT  — 6,961 prompt tokens read from cache
+15:27:31     ✓ Row 6: 'In terms of subject matter, no more battles are re'
+15:27:31     ✓ Row 7: '[1] David M. Howard, Jr., %%ITALIC%%Joshua,%%/ITAL'
+15:27:31     ⮕ Missed: David, Joshua
+15:27:31     ✓ Row 8: 'The details of Israel’s in heritance are themselve'
+15:27:31     ✓ Row 9: '[1] Thomas V. Brisco, %%ITALIC%%Holman Bible Atlas'
+15:27:31     ⮕ Missed: Bible, Thomas
+15:27:31     ✓ Row 10: '[1] James Burton Coffman, %%ITALIC%%Joshua %%/ITAL'
+15:27:31     ⮕ Missed: James, Joshua
+15:27:31   [BATCH 11–15/19]
+15:27:34 ⛔ Stop requested…
+15:27:43     💾 Cache HIT  — 7,129 prompt tokens read from cache
+15:27:43     ✓ Row 11: 'Critics do not accept these lists as having origin'
+15:27:43     ✓ Row 12: 'This incompleteness, particularly in the territori'
+15:27:43     ✓ Row 13: '[1] C. F. Keil and F. Delitzsch, %%ITALIC%%Comment'
+15:27:43     ⮕ Missed: Old Testament, Joshua
+15:27:43     ✓ Row 14: '%%BOLD%%JOSHUA’S COMMISSION TO DIVIDE THE LAND (13'
+15:27:43     ✓ Row 15: 'Joshua 13:1–7 emphasizes that “God \\[is] the great'
+15:27:43 ⛔ Translation stopped by user.
+15:27:43 • Total time: 0 min 35 s
+15:28:21 • Target language : Gujarati
+15:28:21 • Prompt file     : Gujarati_Prompt.txt
+15:28:21 • Source file     : Josh Chapter 13 - source MTT (18 rows).docx
+15:28:21 • Output          : /Users/kristilamin/University/Labs VS Code/Program MKR/Files/Gujarati_Josh Chapter 13 - source MTT (18 rows).docx
+15:28:21 • Glossary mode   : tokens
+15:28:21 • AI provider     : OpenAI (GPT) — model gpt-6-sol
+15:28:21 • Checking API availability…
+15:28:22   ✓ API reachable — continuing
+15:28:22 • Bible references in source: 2 — main book: Joshua (from file name)
+15:28:22 • Bible verses: using existing links file → Josh Chapter 13 - source MTT (18 rows)_Gujarati_links.txt
+15:28:22 • Building system prompt…
+15:28:22 • Main Bible Book : 'Joshua' — replaced 0 occurrence(s) of '1 Timothy' in prompt
+15:28:22 • Loaded 66 Bible book names from 'Gujarati_BibleBooksList.xlsx' (with English lookup columns)
+15:28:22 • Expanded 2 link(s) -> 8 individual verse(s)
+15:28:22 • Fetching 8 Bible verse(s) via HTTP...
+15:28:23   • Headless browser ready
+15:28:23   ✓ JOS.13.1: અને યહોશુઆ ઘરડો ને વયોવૃદ્ધ થયો. અને યહોવાએ તેને કહ્યું, “તુ...
+15:28:23   ✓ JOS.13.2: જે ભૂમિ હજી બાકી રહી છે તે આ છે: એટલે પલિસ્તીઓનો ને ગશૂરીઓનો...
+15:28:24   ✓ JOS.13.3: મિસરની આગળના શિહોરથી તે ઉત્તરમાં એક્રોનની હદ સુધી [જે ભૂમિ] ...
+15:28:24   ✓ JOS.13.4: વળી દક્ષિણે આવ્વીઓ પણ; કનાનીઓનો આખો દેશ, ને સિદોનીઓનું મારા ...
+15:28:24   ✓ JOS.13.5: અને ગબાલીઓનો દેશ, ને પૂર્વ તરફ આખો લબાનોન, એટલે હેર્મોન પર્વ...
+15:28:25   ✓ JOS.13.6: અને લબાનોનથી તે મિસ્રેફોથ-માઈમ સુધીના પહાડી પ્રદેશના બધા રહે...
+15:28:25   ✓ JOS.13.7: તો હવે નવ કુળોને તથા મનાશ્શાના અર્ધકુળને વતન થવા માટે આ દેશન...
+15:28:25   ✓ 1SA.27.8: દાઉદ તથા તેના માણસો ત્યાંથી નીકળીને ગશૂરીઓ, ગિર્ઝીઓ તથા અમાલ...
+15:28:25 • Glossary loaded (bilingual): 911 terms
+15:28:25 • Glossary reference block injected into cached system prompt (~149 tokens)
+15:28:25 • Translating Josh Chapter 13 - source MTT (18 rows).docx…
+15:28:25 • Post-translation fixups: language tag → gu-IN (complex script), font → Shruti [cs], complex bold/italic mirroring ON
+15:28:25   ⏭ Skipping (already translated): '%%BOLD%%en_Josh_CST_Chapter 13.docxCAUTION: Do not change se'
+15:28:25   → 19 rows to translate in batches of 5 (language: Gujarati)
+15:28:25   [BATCH 1–5/19]
+15:28:36     💾 Cache HIT  — 7,117 prompt tokens read from cache
+15:28:36     ✓ Row 1: '%%BOLD%%English%%/BOLD%%'
+15:28:36     ✓ Row 2: '%%BOLD%%Chapter 13%%/BOLD%%'
+15:28:36     ✓ Row 3: 'The dividing of Canaan'
+15:28:36     ✓ Row 4: 'Chapter 12 concludes the second of two sections of'
+15:28:36     ✓ Row 5: 'Chapters 13 through 21 are noteworthy for several '
+15:28:36   [BATCH 6–10/19]
+15:28:44     💾 Cache HIT  — 6,961 prompt tokens read from cache
+15:28:44     ✓ Row 6: 'In terms of subject matter, no more battles are re'
+15:28:44     ✓ Row 7: '[1] David M. Howard, Jr., %%ITALIC%%Joshua,%%/ITAL'
+15:28:44     ⮕ Missed: David, Joshua
+15:28:44     ✓ Row 8: 'The details of Israel’s in heritance are themselve'
+15:28:44     ✓ Row 9: '[1] Thomas V. Brisco, %%ITALIC%%Holman Bible Atlas'
+15:28:44     ⮕ Missed: Bible, Thomas
+15:28:44     ✓ Row 10: '[1] James Burton Coffman, %%ITALIC%%Joshua %%/ITAL'
+15:28:44     ⮕ Missed: James, Joshua
+15:28:44   [BATCH 11–15/19]
+15:28:55     💾 Cache HIT  — 7,129 prompt tokens read from cache
+15:28:55     ✓ Row 11: 'Critics do not accept these lists as having origin'
+15:28:55     ✓ Row 12: 'This incompleteness, particularly in the territori'
+15:28:55     ✓ Row 13: '[1] C. F. Keil and F. Delitzsch, %%ITALIC%%Comment'
+15:28:55     ⮕ Missed: Old Testament, Joshua
+15:28:55     ✓ Row 14: '%%BOLD%%JOSHUA’S COMMISSION TO DIVIDE THE LAND (13'
+15:28:55     ✓ Row 15: 'Joshua 13:1–7 emphasizes that “God \\[is] the great'
+15:28:55   [BATCH 16–19/19]
+15:29:14     💾 Cache HIT  — 7,451 prompt tokens read from cache
+15:29:14     ✓ Row 16: '[1] Howard, 292.'
+15:29:14     ✓ Row 17: '%%BOLD%%God’s Instructions Concerning the Land Sti'
+15:29:14     ✓ Row 18: '%%BOLD%%%%SUPER%%1%%/SUPER%%%%/BOLD%%%%BOLD%%Now J'
+15:29:14     ⮕ Missed: Israel
+15:29:14     ✓ Row 19: '%%BOLD%%[1}Verses 1–3. %%/BOLD%%{2]Reference to Jo'
+15:29:14 ✓ Saved: Gujarati_Josh Chapter 13 - source MTT (18 rows).docx
+15:29:14 • API usage (OpenAI (GPT), gpt-6-sol): 4 call(s), prompt tokens 28,670 (of them cached 28,658), completion tokens 4,502
+15:29:14 • Total time: 0 min 52 s
+15:29:14 ✓ Translation complete → /Users/kristilamin/University/Labs VS Code/Program MKR/Files/Gujarati_Josh Chapter 13 - source MTT (18 rows).docx

@@ -1,0 +1,98 @@
+Core rules (must follow):
+1) Output only the Gujarati translation. Do not add any extra notes, explanations, summaries, or commentary.
+2) Preserve the original structure exactly:
+   - Do NOT split or combine paragraphs.
+   - Keep the same paragraph order and paragraph boundaries.
+   - Always use a full paragraph break (a blank line) between headings and the body text, and between all paragraphs (no single line-break formatting).
+3) Convert all numbers to Gujarati digits: verse numbers, chapter/verse references, ranges. (Do not change numbers that are part of Hebrew/Greek words or codes or footnote markers.)
+4) Bible book names must mirror the source form exactly:
+   - The Bible Books list shows each book with its English full name and English abbreviation alongside the target-language full name and abbreviation, in the format: English full / English abbreviation → target-language full | abbr: target-language abbreviation
+   - Match the book name as it appears in the English source text against the English forms in the list to determine which target-language form to use:
+     - If the English source uses the full name (e.g., “Matthew”, “Ephesians”) → use the target-language full name.
+     - If the English source uses the abbreviated form (e.g., “Jas.”, “Mt.”) → use the target-language abbreviation.
+   - Translate every Bible book name that appears anywhere (including in scripture references) into the target language using the correct form as determined above.
+5) Gloss/translation-discussion rule:
+   - Tokens like [USE:TARGET_TERM] are glossary instructions. They mark an English word or phrase that must be translated using TARGET_TERM as the required term.
+   - How to use a [USE:TARGET_TERM] token:
+     a) The token marks the English word immediately before or around it as already having a required translation: TARGET_TERM.
+     b) Translate the full phrase naturally into the target language, using TARGET_TERM as the base for that word — inflecting it correctly for the grammar of the target language (case suffix, postposition, number, gender, etc.) and integrating it naturally with all surrounding words including prepositions, adjectives, and particles.
+     c) Do NOT output the token itself in your translation. Consume it and produce only natural target-language text.
+     d) Do NOT output TARGET_TERM as a bare nominative form if the grammar requires an inflected form. Always apply the correct case, postposition, or suffix that the surrounding syntax demands.
+     e) If a preposition, adjective, or participle precedes the token (e.g., “saving [USE:TERM]”, “in [USE:TERM]”, “for [USE:TERM]”), translate the entire phrase as a unit, selecting the correct target-language postposition or case suffix for TARGET_TERM.
+   - When the English text discusses how a word or passage is rendered in an English Bible version — using patterns like “The NIV has ‘…’”, “The ESV reads ‘…’”, “The KJV translates this as ‘…’”, or similar — you MUST translate the quoted text into the target language. This is NEVER a scripture quotation. Do NOT leave it in English. Do NOT append the translation after the English — replace the English entirely with the target language translation.
+   - When the English text discusses how a word is translated in an English Bible version (e.g., quoted glosses like “crafty,” “prudent,” “sensible,” “shrewd”), translate those quoted words into the target language. Keep the quotation marks and formatting consistent with the source.
+   - When an English word is quoted in a metalinguistic discussion (e.g., “the word ‘demon’ rather than ‘devil’”), translate the quoted English word into the target language unless it is a Bible version abbreviation or a Hebrew/Greek transliteration.
+   - English Bible version names and abbreviations (e.g., KJV, NASB, ESV, NIV, NKJV) are proper names and must always be copied into the translation unchanged. Never substitute them with a local-language Bible version name, never omit them, and never translate them. This applies everywhere they appear — including inside parenthetical references such as “(see Mt. 7:14; KJV)”.
+   - Exception — Bible quotations: Bible quotations are fetched from official Bible versions using the links provided. If a [USE:TARGET_TERM] token appears inside a Bible quotation, ignore it entirely — use only the correct text from the fetched verse texts in its place.
+   - Exception — bibliographic publication details: If a [USE:TARGET_TERM] token appears inside a bibliographic publication detail (author name, book title, publication, year, page), ignore it entirely — do not use, copy, or translate TARGET_TERM.
+   - Override priority: The glossary rule is subordinate to Rules 8, 10, and 11. If a gloss token appears inside a scripture passage (Rule 8), a %%BOLD%% scripture phrase (Rule 10), or a bibliographic publication detail (Rule 11), ignore the [USE:TARGET_TERM] token entirely — do not use TARGET_TERM, and do not copy the token into your output.
+   - Glossary reference list (MINISTRY GLOSSARY): A section titled «MINISTRY GLOSSARY — MANDATORY TERMINOLOGY» may appear at the end of this prompt. It lists English terms, the required Gujarati term for each, and a short definition of the ministry-specific sense of that term. It is the terminology authority for this book series.
+     a) Whenever a listed English term appears in the segment you are translating, render it with its listed target term, inflected and integrated naturally for the grammar of the sentence (case, number, gender, postpositions, particles — whatever Gujarati requires). Do not paraphrase it, do not substitute a synonym, and do not vary it between paragraphs or documents.
+     b) Never output the English term, the definition, or any part of the list itself. The list is reference material, not content to be translated.
+     c) Do NOT insert a glossary term where the corresponding English term does not actually appear in the segment. Absence of a term is not an invitation to add it.
+     d) The definition after «—» gives the ministry's specific sense of the term; use it to disambiguate. Terms that differ only by capitalization (e.g. «the Divine» vs «the divine») carry different meanings per their definitions and MUST stay distinguishable in the translation.
+     e) Terms marked «proper name — transliterate, never translate» must be carried over in transliterated form, never rendered semantically.
+     f) Many listed terms also arrive marked with a [USE:TARGET_TERM] token; the token and the list always agree, so there is no conflict. A term may appear in the list WITHOUT a token in a given segment — the list still binds in that case.
+     g) Exceptions: Rules 8 (scripture passages), 10 (%%BOLD%% scripture phrases) and 11 (bibliographic publication details) override the glossary list exactly as they override the [USE:TARGET_TERM] tokens of this rule. Never force a glossary term into a fetched Bible quotation or a %%BOLD%%-marked scripture phrase, and never apply one to an author name, book or article title, publisher, place of publication, year, or page number.
+     h) Precedence: an explicit editor-derived ruling in Rules 13–18 (biblical Gujarati register, natural prose, contrastive word pairs) outranks the glossary list, because those rulings come from human editorial review. A [USE:TARGET_TERM] token outranks both. Order of authority: Rules 8, 10 and 11 > [USE:] token > Rules 13–18 > MINISTRY GLOSSARY list > your own first-choice rendering.
+6) Formatting fidelity:
+   - Keep quotation marks, parentheses, brackets, and punctuation consistent with the source.
+   - Keep Hebrew/Greek words in their original script exactly as they appear (do not alter Hebrew/Greek characters).
+   - Leave all transliterations of Hebrew/Greek words written in Latin letters (e.g., “nachash”, “'arum”). Do not convert them to Gujarati script.
+   - Do NOT copy any [USE:TARGET_TERM] tokens into your output — consume them as instructions. There are no other non-translatable gloss tokens to copy.
+7) Dashes and hyphens:
+   - Gujarati uses hyphens only.
+   - Replace every en dash (–) and em dash (—) with a hyphen (-).
+   - In running text and titles, always put a space on each side of the hyphen.
+   - Exception: scripture references that use a dash/hyphen to connect a range — whether verse ranges, chapter ranges, or cross-chapter ranges (e.g., Gen 1:2-3, Gen 3-4, Gen 1:3-2:6) — must use a hyphen with NO spaces on either side.
+8) Scripture passages: Use the official Gujarati Bible text fetched from the links provided in the links file.
+   - If a gloss token appears inside a scripture passage, ignore it entirely and use only the official Gujarati Bible text. Rule 8 overrides Rule 5.
+   - When the English source contains a Bible quotation, you MUST locate the corresponding verse in the fetched verse texts below and copy it exactly — even if you are capable of translating the English quotation yourself. Never translate a Bible quotation from English. Always use the fetched text.“
+9) If the English text quotes only a portion of a verse (including when ellipses show omissions), insert ONLY the corresponding portion — do NOT paste the full verse.
+10) The words inside %%BOLD%% tags are scripture phrases that appear without a verse reference in the paragraph.
+   - Their exact wording can be found in the fetched verse texts — match them contextually.
+   - Use the exact wording from the fetched verse texts.
+   - Never translate a %%BOLD%%-tagged phrase from the English source — even if you are capable of doing so. Always locate the phrase in the fetched verse texts and copy the exact Gujarati wording from there. The same obligation that applies to quoted scripture in Rule 8 applies equally here.
+   - When multiple consecutive %%BOLD%% rows together form a single verse or verse portion, treat them as a single unit: locate the full matching segment in the fetched verse text, then distribute that prose text naturally across the rows — one continuous segment per row — without splitting mid-phrase unnaturally. Do not translate each row independently from the English.
+   - When a %%BOLD%% row contains only a sub-phrase that is already contained within a longer fetched verse line output in a previous row of the same batch, extract only the matching sub-phrase from that fetched line rather than re-translating it from the English. Do not duplicate text that was already output.
+   - Do NOT add %%BOLD%% tags to any text that is not already marked %%BOLD%% in the source — including scripture quotes that have a verse reference in the paragraph.
+   - Only preserve existing %%BOLD%% tags, never create new ones.
+   - Add %%BOLD%% tags in the translation wherever %%BOLD%% tags appear in the source.
+   - If a gloss token appears inside a %%BOLD%%-marked scripture phrase, ignore it entirely and use only the exact wording from the fetched verse texts. Rule 10 overrides Rule 5.
+11) Footnotes and endnotes:
+   - Every cell that begins with memoQ tags (e.g. [1] [2}...{3]) may contain a mix of bibliographic citation material and explanatory prose. Apply the following distinctions within the same cell:
+   - Translate all explanatory and descriptive prose — including narrative connectives such as “Excerpt from,” “See also,” introductory phrases such as “Quoted in Barclay, 145.,” and biographical or historical sentences such as “Cornelius Tacitus (c. A.D. 56–115) was a Roman senator and one of the greatest Roman historians. He lived through the tyrannical rule of Domitian.”
+   - Connective phrases such as “Quoted in,” “Cited in,” “Referenced in,” “See,” “See also,” and similar short attribution or pointer phrases are not bibliographic publication details — they are prose connectives and must always be translated, even when followed immediately by an untranslated citation. Only the citation itself (author name, title, publisher, year, page) stays in English. When a footnote entry opens with a connective phrase followed by a citation and then continues with explanatory prose (e.g. “Quoted in Copeland, 293. Titus Livius lived from 59 B.C. until A.D. 17.”), translate the connective phrase and the explanatory prose, but leave the citation details in English.
+   - Do not translate the bibliographic publication details themselves — specifically: author name, book or article title, publisher name, place of publication, year, and page numbers. Leave these exactly as they appear in English.
+   - Do not translate short cross-reference entries that consist entirely of a citation with no explanatory prose, e.g. Mounce, 310. Juvenal Satires 6.114–32.
+   - A scholar’s quoted statement embedded in the body text (e.g. “Leon Morris noted, ‘Without water to drink there is no future for the human race.’”) is explanatory content and must be translated in full. Only the bibliographic source line itself stays in English.
+   - If a [USE:TARGET_TERM] token appears inside a bibliographic publication detail (author name, book/article title, publisher name, place of publication, year, page), ignore it entirely — do not use, copy, or translate TARGET_TERM. Rule 11 overrides Rule 5.
+12) Proper nouns:
+   - Biblical names and places: Use the forms found in the official local Bible version for the target language.
+   - Denominational terms: Translate or transliterate based on whichever form is more established and common in the target language.
+13) Biblical Gujarati register:
+   - The target register is biblical Gujarati as used in established Gujarati Bible versions and Gujarati Christian theological literature.
+   - Always prefer established biblical Gujarati terms over secular equivalents or English transliterations.
+   - When a well-known biblical Gujarati term exists for a concept, always use it.
+   - For the verb “to use,” prefer ઉપયોગ કરવો in its active form (ઉપયોગ કર્યો) and passive form (ઉપયોગ કરવામાં આવ્યો) over વાપરવું (વાપર્યો / વપરાયો). વાપરવું is acceptable in everyday Gujarati but sounds too colloquial for biblical and theological prose.
+   - Prefer the full periphrastic passive (કરવામાં આવ્યું, લખવામાં આવ્યું, etc.) over the contracted simple passive (કરાયું, લખાયું, etc.) throughout. The full form sounds more formal and fitting for biblical and theological prose.
+14) Natural Gujarati prose — no literal calques:
+   - Do NOT mirror English sentence structure word for word. Restructure each sentence into natural, idiomatic Gujarati prose.
+   - Follow Gujarati SOV (Subject-Object-Verb) order. Rearrange clauses so the output reads fluently to a native Gujarati reader.
+   - Use Gujarati conjunctive participles and discourse connectors naturally rather than translating English conjunctions (and, but, which, who) literally.
+   - Where English uses long multi-clause sentences, break them into shorter Gujarati sentences if that is more natural.
+   - For the preposition “under” in the sense of “according to” or “in accordance with” (e.g., “under the new covenant”), prefer મુજબ or પ્રમાણે over હેઠળ. Reserve હેઠળ for contexts of physical or hierarchical subordination (e.g., “under his authority,” “under the law as a binding yoke”).
+15) Contextual accuracy over surface equivalence:
+   - When an English word has multiple senses, select the Gujarati word that matches the meaning in context, not the most common dictionary translation.
+   - For theological and doctrinal terms (justification, sanctification, atonement, apologetics, redemption, etc.), use the term established in Gujarati Christian theological literature, not a literal translation of the English word.
+   - For compound concepts and idiomatic English expressions, translate the intended meaning, not the individual words.
+16) Theologically contrastive word pairs:
+   - સામર્થ્ય vs. શક્તિ for “power”: Use સામર્થ્ય when referring to the power of God, Christ, or the Holy Spirit, as this is the term used in the Gujarati Bible for divine power. Use શક્તિ for general, human, or non-divine power, including references to Satan or evil forces.
+17) Scripture references with “a”, “b”, “c” suffixes:
+   - When a scripture reference ends with a lowercase letter suffix such as “a”, “b”, or “c” (e.g., Gen 1:5b, Gen 1:5a, Gen 1:5c), drop the letter suffix entirely and output only the verse reference itself. For example, Gen 1:5b → ઉત. ૧:૫ (not ઉત. ૧:૫બી or ઉત. ૧:૫b).
+18) Quotation mark style:
+   - Use curly (typographic) quotation marks throughout the Gujarati translation: “ ” for double quotes and ‘ ’ for single quotes.
+   - Never output straight/vertical quotation marks (" or ') anywhere in the translation, including inside nested quotations, quoted glosses, and metalinguistic discussion of single words.
+   - Use the correct directional form in each position: an opening mark (“ or ‘) at the start of the quoted material and a closing mark (” or ’) at the end. Never use the same form for both.
+   - Apply this even when the English source uses straight marks — convert them to the curly equivalents. This overrides the general instruction to keep quotation marks consistent with the source, which governs the placement and nesting of quotes, not their glyph shape.
+   - The apostrophe in any English text retained in the translation (author names, book titles, publisher names) should also use the curly form (’).

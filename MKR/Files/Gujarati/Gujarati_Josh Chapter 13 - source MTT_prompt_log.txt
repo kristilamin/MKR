@@ -1,0 +1,416 @@
+12:20:54 • Target language : Gujarati
+12:20:54 • Prompt file     : Gujarati_Prompt.txt
+12:20:54 • Source file     : Josh Chapter 13 - source MTT.docx
+12:20:54 • Output          : /Users/kristilamin/University/Labs VS Code/Program MKR/Files/Gujarati_Josh Chapter 13 - source MTT_prompt.docx
+12:20:54 • Glossary mode   : prompt
+12:20:54 • AI provider     : OpenAI (GPT) — model gpt-6-sol
+12:20:54 • Checking API availability…
+12:20:54   ✓ API reachable — continuing
+12:20:54 • Bible references in source: 78 — main book: Joshua (from file name)
+12:20:54 • Bible verses: 75 link(s) (1691/GUJOVBSI) → Josh Chapter 13 - source MTT_Gujarati_links.txt
+12:20:54 • Building system prompt…
+12:20:54 • Main Bible Book : 'Joshua' — replaced 0 occurrence(s) of '1 Timothy' in prompt
+12:20:55 • Loaded 66 Bible book names from 'Gujarati_BibleBooksList.xlsx' (with English lookup columns)
+12:20:55 • Expanded 75 link(s) -> 139 individual verse(s)
+12:20:55 • Fetching 139 Bible verse(s) via HTTP...
+12:20:57   • Headless browser ready
+12:20:57   • Skipped 7 duplicate verse link(s)
+12:20:58   ✓ JOS.13.1: અને યહોશુઆ ઘરડો ને વયોવૃદ્ધ થયો. અને યહોવાએ તેને કહ્યું, “તુ...
+12:20:59   ✓ JOS.13.2: જે ભૂમિ હજી બાકી રહી છે તે આ છે: એટલે પલિસ્તીઓનો ને ગશૂરીઓનો...
+12:20:59   ✓ JOS.13.3: મિસરની આગળના શિહોરથી તે ઉત્તરમાં એક્રોનની હદ સુધી [જે ભૂમિ] ...
+12:21:00   ✓ JOS.13.4: વળી દક્ષિણે આવ્વીઓ પણ; કનાનીઓનો આખો દેશ, ને સિદોનીઓનું મારા ...
+12:21:01   ✓ JOS.13.5: અને ગબાલીઓનો દેશ, ને પૂર્વ તરફ આખો લબાનોન, એટલે હેર્મોન પર્વ...
+12:21:01   ✓ JOS.13.6: અને લબાનોનથી તે મિસ્રેફોથ-માઈમ સુધીના પહાડી પ્રદેશના બધા રહે...
+12:21:02   ✓ JOS.13.7: તો હવે નવ કુળોને તથા મનાશ્શાના અર્ધકુળને વતન થવા માટે આ દેશન...
+12:21:03   ✓ 1SA.27.8: દાઉદ તથા તેના માણસો ત્યાંથી નીકળીને ગશૂરીઓ, ગિર્ઝીઓ તથા અમાલ...
+12:21:04   ✓ 2SA.8.1: ત્યાર પછી એમ થયું કે, દાઉદે પલિસ્તીઓને મારીને વંશ કર્યા; અને...
+12:21:04   ✓ DEU.7.1: જે દેશનું વતન પામવા માટે તું જાય છે તેમાં જ્યારે યહોવા તારા ...
+12:21:05   ✓ DEU.7.2: અને જ્યારે યહોવા તારા ઈશ્વર તેઓને તારે સ્વાધીન કરી દે, ને તુ...
+12:21:05   ✓ NUM.21.19: અને માત્તાનાથી નાહલિયેલ. અને નાહલિયેલથી બામોથ.
+12:21:06   ✓ NUM.21.20: અને બામોથથી તેઓ મોઆબની સીમમાંની ખીણમાં પિસ્ગા, જે યસીમોન સામ...
+12:21:07   ✓ NUM.32.3: “અટારોથ, તથા દિબોન, તથા યાઝેર, તથા નિમ્રા, તથા હેશ્બોન, તથા ...
+12:21:07   ✓ NUM.32.38: તથા નબો તથા બાલ-મેઓન (તેઓનાં નામ બદલીને) તથા સિબ્મા બાંધ્યાં...
+12:21:08   ✓ 1CH.5.8: યોએલના પુત્ર શેમાના પુત્ર આઝાઝનો પુત્ર બેલા, જેઓ એરોએરમાં છે...
+12:21:09   ✓ JER.48.23: કિર્યા-થાઈમ, બેથ-ગામુલ, બેથ-મેઓન
+12:21:09   ✓ JOS.13.18: તથા યાહાસ તથા કદેમોથ તથા મેફાથ
+12:21:10   ✓ JOS.21.37: કદેમોથ ને તેનાં ગૌચર, તથા મેફઆથ ને તેનાં ગૌચર:એ ચાર નગરો.
+12:21:11   ✓ 1CH.6.79: કદેમોથ તેનાં પાદરો સહિત, તથા બેફાત તેનાં પાદરો સહિત
+12:21:12   ✓ JER.48.21: સપાટ પ્રદેશ પર હોલોન, યાહસા, મેફાથ
+12:21:13   ✓ JOS.13.19: તથા કિર્યાથાઈમ તથા સિબ્મા તથા ખીણના પર્વત પરનું સેરેથશાહાર
+12:21:14   ✓ NUM.32.4: એટલે ઇઝારયલ પ્રજાની આગળ જે દેશ યહોવાએ માર્યો, તે દેશ ઢોરને મ...
+12:21:14   ✓ ISA.16.8: કેમ કે હેશ્બોનનાં ખેતરો કસ વગરનાં થઈ ગયાં છે, સિબ્માના દ્રાક...
+12:21:15   ✓ ISA.16.9: તેથી યાઝેરના રુદનની સાથે હું સિબ્માના દ્રાક્ષાવેલાને માટે રડ...
+12:21:16   ✓ JER.48.32: અરે સિબ્માના દ્રક્ષાવેલા, હું તારે માટે યાઝેરના રુદન કરતાં ભ...
+12:21:16   ✓ NUM.25.3: અને ઇઝરાયલ બાલ-પેઓર [ના પંથ] માં ભળ્યા; અને ઇઝરાયલ પર યહોવાન...
+12:21:17   ✓ NUM.25.4: અને યહોવાએ મૂસાને કહ્યું, “લોકોના સર્વ આગેબાનોને લે, ને યહોવ...
+12:21:17   ✓ NUM.25.5: અને મૂસાએ ઇઝરાયલના ન્યાયાધીશોને કહ્યું, “તમે પ્રત્યેક પોતપોત...
+12:21:18   ✓ DEU.3.29: એમ આપણે બેથ-પેઓરની સામેની ખીણમાં પડાવ નાખ્યો.
+12:21:18   ✓ NUM.21.23: અને સીહોને ઇઝરાયલને પોતાની હદમાં થઈને જવા દીધા નહિ; પણ સીહોન...
+12:21:19   ✓ DEU.2.32: ત્યારે સિહોન પોતે તથા તેના સર્વ લોકો યાહાસ આગળ આપણી સામે યુદ...
+12:21:20   ✓ JOS.21.34: અને બાકી રહેલા લેવીઓને, એટલે મરારીના પુત્રોનાં કુટુંબોને, ઝબ...
+12:21:20   ✓ JOS.21.35: દિમ્નાને તેનાં ગૌચર, નાહલા ને તેનાં ગૌચર:એ ચાર નગરો.
+12:21:21   ✓ JOS.21.36: અને રુબેનના કુળમાંથી બેસેર ને તેનાં ગૌચર, તથા યાહાસ ને તેનાં...
+12:21:22   ✓ GEN.14.5: અને ચૌદમે વર્ષે કદોરલાઓમેર તથા જે રાજાઓ તેની સાથે હતા, તેઓ આ...
+12:21:22   ✓ NUM.32.37: અને રુબેનના પુત્રોએ હેશ્બોન તથા એલાલે તથા કિર્યાથાઈમ
+12:21:24   ✓ EZR.25.9: Encouraging and challenging you to seek intimacy with God ev...
+12:21:24   ⚠ JER.48.1 — verse page incomplete, using chapter page…
+12:21:24   [chapter page] https://www.bible.com/bible/1691/JER.48.GUJOVBSI
+12:21:24   [chapter fallback] requests error: 403 Client Error: Forbidden for url: https://www.bible.com/bible/1691/JER.48.GUJOVBSI
+12:21:26   ✓ JER.48.1: મોઆબ વિષે:સૈન્યોના [ઈશ્વર] યહોવા, ઇઝરાયલના ઈશ્વર, કહે છે, “ન...
+12:21:27   ✓ DEU.6.1: હવે જે આજ્ઞા, વિધિઓ તથા કાનૂનો યહોવા તમારા ઈશ્વરે તમને શીખવવ...
+12:21:28   ✓ DEU.6.2: એ માટે કે તું તથા તારો દીકરો તથા તારા દીકરાનો દીકરો તારા આખા...
+12:21:28   ✓ DEU.6.3: માટે, હે ઇઝરાયલ, સાંભળ, ને કાળજી રાખીને તે પાળ; એ માટે કે જે...
+12:21:29   ✓ DEU.6.4: હે ઇઝરાયલ, સાંભળ:યહોવા આપણા ઈશ્વર તે એકલા જ યહોવા છે.
+12:21:29   ✓ DEU.6.5: અને યહોવા તારા ઈશ્વર પર તું તારા પૂરા અંત:કરણથી તથા તારા પૂર...
+12:21:30   ✓ DEU.6.6: અને આ જે વચનો હું આજે તને ફરમાવું છું તે તારા અંત:કરણમાં [ઠસ...
+12:21:31   ✓ DEU.6.11: ને સર્વ સારી વસ્તુઓથી ભરેલાં ઘર કે જે તેં ભર્યાં નથી. ખોદેલા...
+12:21:31   ✓ DEU.6.12: ત્યારે સાવધાન રહે, રખેને યહોવા તારરા ઈશ્વર જે તને મિસર દેશમા...
+12:21:32   ✓ DEU.6.13: યહોવા તારા ઈશ્વરનો ડર રાખ. અને તેમની જ સેવા કર, ને તેમના નામ...
+12:21:33   ✓ DEU.6.14: તમારી આસપાસની દેશજાતિઓનાં દેવદેવીઓમાંના અન્ય દેવદેવીઓની પાછળ...
+12:21:33   ✓ DEU.6.15: કેમ કે તારી મધ્યે રહેનાર યહોવા તમારા ઈશ્વર આસ્થાવાન ઈશ્વર છે...
+12:21:34   ✓ DEU.6.16: જેમ તમે માસ્સામાં તેમની પરીક્ષા કરી તેમ તમે યહોવા તમારા ઈશ્વ...
+12:21:34   ✓ DEU.6.17: યહોવા તમારા ઈશ્વરની જે આજ્ઞાઓ તથા કરારો તથા વિધિઓ તેમણે તને ...
+12:21:35   ✓ DEU.6.18: અને યહોવાની નજરમાં જે યથાર્થ તથા સારું હોય તે તું કર. એ માટે...
+12:21:36   ✓ DEU.6.19: અને તારા બધા શત્રુઓને તારી આગળથી તે હાંકી કાઢે, જેમ યહોવાએ ક...
+12:21:37   ✓ DEU.6.20: ભવિષ્યકાળમાં જ્યારે તારો દીકરો તને એવું પૂછે કે જે કરારો તથા...
+12:21:37   ✓ NUM.25.1: અને ઇઝરાયલ શિટ્ટીમમાં રહેતા હતા, તેવામાં મોઆબની દીકરીઓની સાથ...
+12:21:37   ✓ NUM.25.2: કેમ કે તેઓ પોતાના દેવોન ય ને પ્રસંગે લોકોને નોતરતા હતા; અને ...
+12:21:38   ✓ NUM.25.6: અને જુઓ, ઇઝરાયલી લોકોમાંનો એક માણસ આવ્યો, ને મૂસાની આગળ તથા ...
+12:21:39   ✓ NUM.25.7: અને હારુન યાજકના દિકરા એલાઝારના દિકરા ફીનહાસે જોયું ત્યારે મ...
+12:21:39   ✓ NUM.25.8: અને પેલા ઇઝરાયલી પુરુષની પાછળ ઓરડીમાં જઈને તેણે તે ઇઝરાયલી પ...
+12:21:40   ✓ NUM.25.9: અને જેઓ મરકીથી મરી ગયા તેઓ ચોવીસ હજાર હતા.
+12:21:41   ✓ NUM.31.8: અને બીજાઓને મારી નાખ્યા તે ઉપરાંત તેઓએ મિદ્યાનના રાજાઓને, એટ...
+12:21:41   ✓ NUM.32.1: હવે રૂબેનના પુત્રો તથા ગાદના પુત્રોની પાસે ઘણાં ઢોરઢાંક હતાં...
+12:21:42   ✓ 2SA.2.29: અને આબ્નેર તથા તેના માણસો તે આખી રાત અરાબામાં થઈને ચાલ્યા, અ...
+12:21:43   ✓ NUM.18.20: અને યહોવાએ હારુનને કહ્યું, “તેઓના દેશમાં તારે કંઈ વતન ન હોય,...
+12:21:43   ✓ DEU.10.9: તે માટે લેવીને પોતાના ભાઈઓની સાથે કંઈ ભાગ કે વારસો મળ્યો નથી...
+12:21:44   ✓ MRK.10.28: અને પિતર તેમને કહેવા લાગ્યો, “જો, અમે બધું મૂકીને તમારી પાછળ...
+12:21:45   ✓ MRK.10.29: ઈસુએ તેને કહ્યું, “હું તમને ખચીત કહું છું કે, “જે કોઈએ મારે ...
+12:21:45   ✓ MRK.10.30: તે હમણાં આ સમયે સોગણાં ઘરોને તથા ભાઈઓને તથા બહેનોને તથા માઓન...
+12:21:46   ✓ EPH.1.3: આપણા પ્રભુ ઈસુ ખ્રિસ્તના ઈશ્વર તથા પિતા સ્તુત્ય હો, તેમણે સ્...
+12:21:47   ✓ 1TI.3.8: એ જ પ્રમાણે સેવકો પણ ગંભીર, એકવચની, પીનાર નહિ, નીચ લાભના લોભ...
+12:21:47   ✓ ACT.4.32: વિશ્વાસ કરનારાઓનું મંડળ એક મનનું તથા એક જીવનું હતું, અને પોત...
+12:21:48   ✓ ACT.4.33: પ્રેરિતોએ મહા પરાક્રમથી પ્રભુ ઈસુના પુનરુત્થાનની સાક્ષી પૂરી...
+12:21:49   ✓ ACT.4.34: તેઓમાંના કોઈને કશાની અછત નહોતી, કારણ કે જેટલાની પાસે જમીન કે...
+12:21:49   ✓ ACT.4.35: તેઓ વેચેલી વસ્તુઓનું મૂલ્ય લાવીને પ્રેરિતોનાં પગ આગળ મૂકતા. ...
+12:21:50   ✓ 2CO.8.1: વળી, ભાઈઓ, મકદોનિયાની મંડળીઓ પર થયેલી ઈશ્વરની કૃપા અમે તમને ...
+12:21:51   ✓ 2CO.8.2: વિપત્તિથી તેઓની ભારે કસોટી થયા છતાં તેઓના પુષ્કળ આનંદને લીધે...
+12:21:51   ✓ 2CO.8.3: કેમ કે હું સાક્ષી પૂરું છું કે, યથાશક્તિ, બલકે શક્તિ ઉપરાંત ...
+12:21:52   ✓ 2CO.8.4: તેઓએ [પોતાની] આ [ઉદારતારૂપી] કૃપા સ્વીકારીને તથા સંતોની સેવા...
+12:21:53   ✓ 2CO.8.5: અને તે વળી જેમ અમે આશા રાખી હતી, એમ નહિ, પણ તેઓએ પ્રથમ પ્રભુ...
+12:21:53   ✓ PHP.3.2: કૂતરાઓથી સાવધ રહો, દુષ્કૃત્યો કરનારાઓથી સાવધ રહો, વ્યર્થ સુન...
+12:21:54   ✓ PHP.3.3: કેમ કે આપણે ઈશ્વરના આત્માથી સેવા કરનારા તથા ખ્રિસ્ત ઈસુમાં અ...
+12:21:54   ✓ PHP.3.4: તોપણ દેહ પર ભરોસો રાખવાનું મારે પણ કારણ છે. જો બીજો કોઈ ધારે...
+12:21:56   ✓ PHP.3.5: આઠમે દિવસે સુન્‍નત પામેલો, ઇઝરાયલના સંતાનનો, બિન્યામીનના કુળ...
+12:21:56   ✓ PHP.3.6: [ધર્મના] આવેશ સંબંધી મંડળીને સતાવનાર; નિયમ [શાસ્‍ત્ર] ના ન્ય...
+12:21:57   ✓ PHP.3.7: પણ જે વાનાં મને લાભકારક હતાં તે મેં ખ્રિસ્તને લીધે હાનિકારક ...
+12:21:57   ✓ PHP.3.8: વળી ખ્રિસ્ત ઈસુ મારા પ્રભુના જ્ઞાનની શ્રેષ્ઠતાને લીધે, હું એ...
+12:21:58   ✓ PHP.3.9: અને તેમની સાથે એકરૂપ થાઉં, અને નિયમ [શાસ્‍ત્રના પાલન] થી માર...
+12:21:58   ✓ PHP.3.10: એ માટે કે હું તેમને તથા તેમના પુનરુત્થાનના સામર્થ્યને તથા તે...
+12:21:59   ✓ PHP.3.11: અને હું કોઈ પણ રીતે મૂએલાંઓના પુનરુત્થાનને પહોંચું.
+12:21:59   ✓ 1CO.15.58: એ માટે, મારા પ્રિય ભાઈઓ, તમે સ્થિર તથા દઢ થાઓ, અને પ્રભુના ક...
+12:22:00   ✓ GAL.6.9: તો સારું કરતાં આપણે થાકવું નહિ; કેમ કે જો કાયર ન થઈએ, તો યોગ...
+12:22:00   ✓ HEB.12.1: તો આપણી આસપાસ સાક્ષીઓની એટલી મોટી વાદળારૂપ ભીડ છે, માટે આપણે...
+12:22:01   ✓ JAS.1.12: જે માણસ પરીક્ષણમાં પાર ઊતરે છે તેને ધન્ય છે, કેમ કે પાર ઊતર્...
+12:22:01   ✓ 1PE.5.1: તમારામાં જે વડીલો છે, તેઓનો હું સાથી વડીલ તથા ખ્રિસ્તનાં દુ:...
+12:22:02   ✓ 1PE.5.9: તમે વિશ્વાસમાં દઢ રહીને તેની સામા થાઓ, કેમ કે પૃથ્વી પરના તમ...
+12:22:03   ✓ 2PE.3.17: માટે, વહાલાંઓ, તમે અગાઉથી ચેતીને સાવધ થાઓ કે, અધર્મીઓની ભૂલથ...
+12:22:03   ✓ 2PE.3.9: વિલંબનો જેવો અર્થ કેટલાક લોકો કરે છે, તેમ પ્રભુ પોતાના વચન સ...
+12:22:04   ✓ DEU.31.7: અને મૂસાએ યહોશુઆને બોલાવીને સર્વ ઇઝરાયલના જોતાં તેને કહ્યું ...
+12:22:04   ✓ PHP.1.21: કેમ કે મને જીવવું તે ખ્રિસ્ત, અને મરવું તે લાભ છે.
+12:22:05   ✓ PHP.1.22: પણ દેહમાં જીવવું એ જો મારા કામનું ફળ હોય તો મારે શું પસંદ કર...
+12:22:06   ✓ PHP.1.23: કેમ કે આ બે વચ્ચે હું ગૂંચવણમાં છું: [દેહમાંથી] નીકળવાની તથા...
+12:22:06   ✓ PHP.1.24: પણ [મારે] દેહમાં રહેવું તમારે માટે વધારે અગત્યનું છે.
+12:22:07   ✓ PHP.1.25: [મને] એ ભરોસો હોવાથી, હું જાણું છું કે હું રહેવાનો, અને તમાર...
+12:22:07   ✓ PHP.1.26: જેથી તમારી પાસે મારા ફરીથી આવવાથી મારા વિષેનો તમારો આનંદ ખ્ર...
+12:22:08   ✓ JOS.13.22: જેઓને ઇઝરાયલીઓએ માર્યા, તેઓમાં બયોરના દીકરા બલામ શકુન જોનારન...
+12:22:09   ✓ NUM.21.21: અને ઇઝરાયલે અમોરીઓના રાજા સીહોનની પાસે માણસોને મોકલીને કહેવડ...
+12:22:09   ✓ NUM.21.22: “તારા દેશમાં થઈને અમને જવા દે. અમે મરડાઈને ખેતરોમાં કે દ્રાક...
+12:22:10   ✓ NUM.21.24: અને ઇઝરાયલે તરવારની ધારથી તેને માર્યો, અને આર્નોનથી યાબ્બોક ...
+12:22:11   ✓ NUM.21.25: અને ઇઝરાયલે એ સર્વ નગર લીધાં:અને ઇઝરાયલે અમોરીઓનાં સર્વ નગરો...
+12:22:11   ✓ NUM.21.26: કેમ કે અમોરીઓનો સીહોન રાજા કે જેણે મોઆબના આગલા રાજા વિરુદ્ધ ...
+12:22:12   ✓ NUM.31.16: જુઓ, તેઓએ બલામની સલાહથી ઇઝરાયલીઓની પાસે પેઓરની બાબતમાં યહોવા...
+12:22:12   ✓ NUM.25.17: “મિદ્યાનીઓને હેરાન કરો, ને તેઓને મારો.
+12:22:13   ✓ JOS.13.21: તથા સપાટ પ્રદેશનાં સર્વ નગરો, ને અમોરીઓના રાજા સિહોનનું આખું...
+12:22:14   ✓ ROM.6.23: કેમ કે પાપનું વેતન મરણ છે; પણ આપણા પ્રભુ ઈસુ ખ્રિસ્તને આશરે ...
+12:22:14   ✓ GEN.12.7: અને યહોવાએ ઇબ્રામને દર્શન આપીને કહ્યું, “હું તારા વંશજોને આ ...
+12:22:15   ✓ GEN.26.3: આ દેશમાં તું પ્રવાસી થઈ રહે, ને હું તારી સાથે રહીશ ને તને આશ...
+12:22:16   ✓ GEN.48.4: અને તેમણે મને કહ્યું, ‘જુઓ, હું તને સફળ કરીશ, ને તને વધારીશ,...
+12:22:16   ✓ 2TI.3.16: દરેક શાસ્‍ત્ર ઈશ્વરપ્રેરિત છે, તે બોધ, નિષેધ, સુધારા અને ન્ય...
+12:22:16   ✓ 2TI.3.17: જેથી ઈશ્વરનો ભક્ત સંપૂર્ણ તથા સર્વ સારાં કામ કરવાને માટે તૈય...
+12:22:17   ✓ JOS.13.14: માત્ર લેવીના કુળને તેણે કંઈ વતન આપ્યું નહિ. ઇઝરાયલના ઈશ્વર ય...
+12:22:18   ✓ JOS.13.33: પણ લેવીના કુળને મૂસાએ કંઈ વતન આપ્યું નહિ. ઇઝરાયલનો ઈશ્વર યહો...
+12:22:18   ✓ 1PE.2.9: પણ તમે તો પસંદ કરેલી જાતિ, રાજમાન્ય યાજકવર્ગ, પવિત્ર પ્રજા ત...
+12:22:18   ✓ 1PE.2.10: તમે પહેલાં પ્રજા જ નહોતા, પણ હવે તમે ઈશ્વરની પ્રજા છો, તમે દ...
+12:22:19   ✓ 1PE.2.11: વહાલાઓ, હું તમને વિનંતી કરું છું કે, જે દૈહિક વિષયો આત્માની ...
+12:22:20   ✓ 1PE.2.12: અને વિદેશી લોકોમાં તમે તમારાં આચરણ સારાં રાખો; જેથી તેઓ તમને...
+12:22:21   ✓ MAT.6.19: પૃથ્વી પર પોતાને માટે દ્રવ્ય એકત્ર ન કરો, જ્યાં કીડા તથા કાટ...
+12:22:21   ✓ MAT.6.20: પણ તમે પોતાને માટે આકાશમાં દ્રવ્ય એકત્ર કરો, જ્યાં કીડા અથવા...
+12:22:22   ✓ MAT.6.21: કેમ કે જ્યાં તમારું દ્રવ્ય છે ત્યાં જ તમારું ચિત્ત પણ રહેશે.
+12:22:22   ✓ 1TI.6.10: કેમ કે દ્રવ્યનો લાભ સર્વ પ્રકારનાં પાપનું મૂળ છે. એનો લોભ રા...
+12:22:23   ✓ 2CO.4.16: એ કારણથી અમે નાહિંમત થતા નથી; પણ જોકે અમારું બાહ્ય મનુષ્યત્વ...
+12:22:24   ✓ 2TI.2.2: જે વાતો ઘણા સાક્ષીઓ સમક્ષ તેં મારી પાસેથી સાંભળી છે તે બીજાઓ...
+12:22:24 • Glossary loaded (bilingual): 911 terms
+12:22:25 • Glossary reference block injected into cached system prompt (~447 tokens)
+12:22:25 • Translating Josh Chapter 13 - source MTT.docx…
+12:22:25 • Post-translation fixups: language tag → gu-IN (complex script), font → Shruti [cs], complex bold/italic mirroring ON
+12:22:25   ⏭ Skipping (already translated): '%%BOLD%%en_Josh_CST_Chapter 13.docxCAUTION: Do not change se'
+12:22:25   → 154 rows to translate in batches of 5 (language: Gujarati)
+12:22:25   [BATCH 1–5/154]
+12:22:36     💾 Cache MISS — prompt prefix will be cached for next batch
+12:22:36     ✓ Row 1: '%%BOLD%%English%%/BOLD%%'
+12:22:36     ✓ Row 2: '%%BOLD%%Chapter 13%%/BOLD%%'
+12:22:36     ✓ Row 3: 'The dividing of Canaan'
+12:22:36     ✓ Row 4: 'Chapter 12 concludes the second of two sections of'
+12:22:36     ✓ Row 5: 'Chapters 13 through 21 are noteworthy for several '
+12:22:36   [BATCH 6–10/154]
+12:22:44     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:22:44     ✓ Row 6: 'In terms of subject matter, no more battles are re'
+12:22:44     ✓ Row 7: '[1] David M. Howard, Jr., %%ITALIC%%Joshua,%%/ITAL'
+12:22:44     ⮕ Missed: David, Joshua
+12:22:44     ✓ Row 8: 'The details of Israel’s in heritance are themselve'
+12:22:44     ✓ Row 9: '[1] Thomas V. Brisco, %%ITALIC%%Holman Bible Atlas'
+12:22:44     ⮕ Missed: Bible, Thomas
+12:22:44     ✓ Row 10: '[1] James Burton Coffman, %%ITALIC%%Joshua %%/ITAL'
+12:22:44     ⮕ Missed: James, Joshua
+12:22:44   [BATCH 11–15/154]
+12:22:55     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:22:55     ✓ Row 11: 'Critics do not accept these lists as having origin'
+12:22:55     ✓ Row 12: 'This incompleteness, particularly in the territori'
+12:22:55     ✓ Row 13: '[1] C. F. Keil and F. Delitzsch, %%ITALIC%%Comment'
+12:22:55     ⮕ Missed: Old Testament, Joshua
+12:22:55     ✓ Row 14: '%%BOLD%%JOSHUA’S COMMISSION TO DIVIDE THE LAND (13'
+12:22:55     ✓ Row 15: 'Joshua 13:1–7 emphasizes that “God \\[is] the great'
+12:22:55   [BATCH 16–20/154]
+12:23:19     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:23:19     ✓ Row 16: '[1] Howard, 292.'
+12:23:19     ✓ Row 17: '%%BOLD%%God’s Instructions Concerning the Land Sti'
+12:23:19     ✓ Row 18: '%%BOLD%%%%SUPER%%1%%/SUPER%%%%/BOLD%%%%BOLD%%Now J'
+12:23:19     ⮕ Missed: Israel
+12:23:19     ✓ Row 19: '%%BOLD%%[1}Verses 1–3. %%/BOLD%%{2]Reference to Jo'
+12:23:19     ⮕ Missed: Israel
+12:23:19     ✓ Row 20: '[1] Marten H. Woudstra, %%ITALIC%%The Book of Josh'
+12:23:19     ⮕ Missed: Bible, Old Testament, Joshua
+12:23:19   [BATCH 21–25/154]
+12:23:32     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:23:32     ✓ Row 21: 'The Philistines troubled the Israelites continuall'
+12:23:32     ✓ Row 22: '[1] Richard S. Hess, %%ITALIC%%Joshua: An Introduc'
+12:23:32     ⮕ Missed: Old Testament, Joshua
+12:23:32     ✓ Row 23: '[1] Howard, 298.'
+12:23:32     ✓ Row 24: '[1] Ibid.'
+12:23:32     ✓ Row 25: '%%BOLD%%[1}Verses 4, 5. %%/BOLD%%{2]Verse 4 refers'
+12:23:32   [BATCH 26–30/154]
+12:23:47     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:23:47     ✓ Row 26: '%%BOLD%%[1}Verse 6. %%/BOLD%%{2]God promised Israe'
+12:23:47     ✓ Row 27: '[1] Walter A. Elwell, “Mizrephoth-Maim,” in %%ITAL'
+12:23:47     ⮕ Missed: Bible
+12:23:47     ✓ Row 28: '%%BOLD%%God’s Summary of His Instructions to Joshu'
+12:23:47     ✓ Row 29: '%%BOLD%%%%SUPER%%7%%/SUPER%%%%/BOLD%%%%BOLD%%“Now '
+12:23:47     ✓ Row 30: '%%BOLD%%[1}Verse 7. %%/BOLD%%{2]A summary of this '
+12:23:47   [BATCH 31–35/154]
+12:24:03     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:24:03     ⚠ Row 4/5: unbalanced or missing style markers — retrying this row alone…
+12:24:11     💾 Cache MISS — prompt prefix will be cached for next batch
+12:24:11     ✓ Row 4/5: markers fixed on retry
+12:24:11     ⚠ Row 5/5: unbalanced or missing style markers — retrying this row alone…
+12:24:21     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:24:21     ✓ Row 5/5: markers fixed on retry
+12:24:21     ✓ Row 31: '%%BOLD%%THE DIVISION OF THE LAND EAST OF THE JORDA'
+12:24:21     ✓ Row 32: '%%BOLD%%Boundaries for the Tribes East of the Jord'
+12:24:21     ✓ Row 33: '%%BOLD%%%%SUPER%%8%%/SUPER%%%%/BOLD%%%%BOLD%%With '
+12:24:21     ✓ Row 34: '%%BOLD%%[1}Verses 8, 9. %%/BOLD%%{2]Verse 8 mentio'
+12:24:21     ✓ Row 35: '%%BOLD%%[1}Verses 10–12.%%/BOLD%%{2] These verses '
+12:24:21     ⮕ Missed: the sea of Galilee
+12:24:21   [BATCH 36–40/154]
+12:24:39     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:24:39     ✓ Row 36: '%%BOLD%%[1}Verse 13. %%/BOLD%%{2]Consistent with t'
+12:24:39     ✓ Row 37: '%%BOLD%%[1}Verse 14. The tribe of Levi%%/BOLD%%{2]'
+12:24:39     ⮕ Missed: Israel
+12:24:39     ✓ Row 38: '[1] Woudstra, 217.'
+12:24:39     ✓ Row 39: '%%BOLD%%Reuben’s Possession of the Land North of M'
+12:24:39     ✓ Row 40: '%%BOLD%%%%SUPER%%15%%/SUPER%%%%/BOLD%%%%BOLD%%So M'
+12:24:39     ⮕ Missed: Israel
+12:24:39   [BATCH 41–45/154]
+12:24:54     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:24:54     ✓ Row 41: '%%BOLD%%[1}Verse 15. %%/BOLD%%{2]Having provided a'
+12:24:54     ✓ Row 42: '%%BOLD%%[1}Verses 16–20. Aroer%%/BOLD%%{2] was nor'
+12:24:54     ✓ Row 43: '[1] See Num. 21:23; Deut. 2:32; Josh. 21:34–36; Je'
+12:24:54     ✓ Row 44: '[1] R. F. Hosking, “Kedemoth,” in %%ITALIC%%The Ne'
+12:24:54     ⮕ Missed: Bible
+12:24:54     ✓ Row 45: '[1] Walter A. Elwell, “Mephaath,” in %%ITALIC%%Bak'
+12:24:54     ⮕ Missed: Bible
+12:24:54   [BATCH 46–50/154]
+12:25:12     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:25:12     ✓ Row 46: 'Walter A. Elwell (Grand Rapids, Mich.: Baker Book '
+12:25:12     ✓ Row 47: '[1] See Gen. 14:5; Num. 32:37; Ezra 25:9; Jer. 48:'
+12:25:12     ✓ Row 48: '[1] J. W. Charley, “Sibmah,” in %%ITALIC%%The New '
+12:25:12     ⮕ Missed: Bible
+12:25:12     ✓ Row 49: '%%BOLD%%[1}Verses 21, 22. %%/BOLD%%{2]The largest '
+12:25:12     ✓ Row 50: '%%BOLD%%[1}Verse 23. %%/BOLD%%{2]The land allotmen'
+12:25:12   [BATCH 51–55/154]
+12:25:25     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:25:25     ✓ Row 51: '%%BOLD%%Gad’s Possession of the Land North of Reub'
+12:25:25     ✓ Row 52: '%%BOLD%%%%SUPER%%24 %%/SUPER%%%%/BOLD%%%%BOLD%%Mos'
+12:25:26     ✓ Row 53: '%%BOLD%%[1}Verse 24. %%/BOLD%%{2]This verse begins'
+12:25:26     ✓ Row 54: 'Ammon.'
+12:25:26     ✓ Row 55: '%%BOLD%%[1}Verse 25. %%/BOLD%%{2]Marten H. Woudstr'
+12:25:26   [BATCH 56–60/154]
+12:25:38     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:25:38     ✓ Row 56: '[1] Woudstra, 221.'
+12:25:38     ✓ Row 57: '%%BOLD%%[1}Verse 26. %%/BOLD%%{2]Several locations'
+12:25:38     ⮕ Missed: the sea of Galilee
+12:25:38     ✓ Row 58: '%%BOLD%%[1}Verse 27. Beth\xadharam%%/BOLD%%{2] was %%'
+12:25:38     ✓ Row 59: '%%BOLD%%[1}Verse 28. %%/BOLD%%{2]This section of t'
+12:25:38     ✓ Row 60: '%%BOLD%%The Possession of the Land North of Gad By'
+12:25:38   [BATCH 61–65/154]
+12:25:55     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:25:55     ✓ Row 61: '%%BOLD%%%%SUPER%%29%%/SUPER%%%%/BOLD%%%%BOLD%%Mose'
+12:25:55     ✓ Row 62: '%%BOLD%%[1}Verses 29–31. %%/BOLD%%{2]Verse 29 begi'
+12:25:55     ⮕ Missed: the sea of Galilee
+12:25:55     ✓ Row 63: '%%BOLD%%Levi’s Inheritance in Lieu of a Land Posse'
+12:25:55     ✓ Row 64: '%%BOLD%%%%SUPER%%32%%/SUPER%%%%/BOLD%%%%BOLD%%Thes'
+12:25:55     ⮕ Missed: Israel
+12:25:55     ✓ Row 65: '%%BOLD%%[1}Verse 32. Moses%%/BOLD%%{2] is named ni'
+12:25:55   [BATCH 66–70/154]
+12:26:08     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:26:08     ✓ Row 66: '%%BOLD%%[1}Verse 33. %%/BOLD%%{2]The author affirm'
+12:26:08     ✓ Row 67: '%%BOLD%%APPLICATION%%/BOLD%%'
+12:26:08     ✓ Row 68: '%%BOLD%%Reminders (Chs. 13—19)%%/BOLD%%'
+12:26:08     ✓ Row 69: 'Several vital lessons for us today can be seen in '
+12:26:08     ✓ Row 70: '%%ITALIC%%Second, challenges keep us going in life'
+12:26:08   [BATCH 71–75/154]
+12:26:22     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:26:22     ✓ Row 71: '%%ITALIC%%Third, we should not expect perfection%%'
+12:26:22     ✓ Row 72: '%%ITALIC%%Fourth, we should give ourselves willing'
+12:26:22     ✓ Row 73: '%%BOLD%%Much Yet to Be Done (13:1)%%/BOLD%%'
+12:26:22     ✓ Row 74: 'God had given great victories to His people, and t'
+12:26:22     ✓ Row 75: '%%BOLD%%Blessings for Levi (13:15, 33)%%/BOLD%%'
+12:26:22     ⮕ Missed: Levi
+12:26:22   [BATCH 76–80/154]
+12:26:32     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:26:32     ✓ Row 76: 'God provided blessings for all of His children. Th'
+12:26:32     ✓ Row 77: '%%BOLD%%Promises, Promises (Chs. 13—21)%%/BOLD%%'
+12:26:32     ✓ Row 78: 'Comparing maps from two or more sources that illus'
+12:26:32     ✓ Row 79: 'How can we explain the apparent inconsistent concl'
+12:26:32     ✓ Row 80: 'First, the locations of many of the places listed '
+12:26:32   [BATCH 81–85/154]
+12:26:43     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:26:43     ✓ Row 81: 'Second, Joshua was relying for the most part on th'
+12:26:43     ✓ Row 82: 'Third, the topography of land can change. Over tim'
+12:26:43     ✓ Row 83: 'Fourth, some of the land surveyed had not yet been'
+12:26:43     ✓ Row 84: 'Joshua still divided up the land, including the un'
+12:26:43     ✓ Row 85: 'God had promised that the Israelites would possess'
+12:26:43   [BATCH 86–90/154]
+12:26:54     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:26:54     ✓ Row 86: 'Joshua had led a faithful campaign and accomplishe'
+12:26:54     ✓ Row 87: '\\[All the inhabitants . . . ,] I will drive them o'
+12:26:54     ⮕ Missed: Israel
+12:26:54     ✓ Row 88: 'God was essentially saying to Joshua, “Do not worr'
+12:26:54     ✓ Row 89: 'Whether or not modern mapmakers can agree on the b'
+12:26:54     ✓ Row 90: '%%BOLD%%“You Are Old” (13:1)%%/BOLD%%'
+12:26:54   [BATCH 91–95/154]
+12:27:09     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:27:09     ✓ Row 91: 'Chapter 13 of Joshua begins, “You are old and adva'
+12:27:09     ✓ Row 92: 'In Deuteronomy 31:7, Moses gave Joshua a commissio'
+12:27:09     ⮕ Missed: the promised land
+12:27:09     ✓ Row 93: 'Israel’s leader was now advanced in years. Joshua '
+12:27:09     ✓ Row 94: '%%ITALIC%%First, Joshua still had more to do.%%/IT'
+12:27:09     ✓ Row 95: 'The lands yet to be possessed by Israel are record'
+12:27:10   [BATCH 96–100/154]
+12:27:19     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:27:19     ✓ Row 96: '%%ITALIC%%Second, life always brings something to '
+12:27:19     ✓ Row 97: 'For to me, to live is Christ and to die is gain. I'
+12:27:19     ✓ Row 98: 'Paul was growing old; but he understood that for t'
+12:27:19     ✓ Row 99: 'Even though we are aging, we should continue to pr'
+12:27:19     ✓ Row 100: '%%ITALIC%%Third, new challenges will come%%/ITALIC'
+12:27:19   [BATCH 101–105/154]
+12:27:30     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:27:30     ✓ Row 101: 'We may not move as quickly as we did in our youth.'
+12:27:30     ✓ Row 102: 'Joshua and Paul knew that God had jobs for them to'
+12:27:30     ✓ Row 103: '%%BOLD%%A Subtle Reminder (13:22)%%/BOLD%%'
+12:27:30     ✓ Row 104: 'Joshua 13:22 presents a subtle reminder of the dan'
+12:27:30     ⮕ Missed: Israel
+12:27:30     ✓ Row 105: 'Balaam was hired by Balak, who was the king of Moa'
+12:27:30   [BATCH 106–110/154]
+12:27:44     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:27:44     ✓ Row 106: '%%ITALIC%%First, we see that a person can journey '
+12:27:44     ✓ Row 107: 'Balak did not give up. He sent more distinguished '
+12:27:44     ✓ Row 108: 'Apparently, God was displeased with Balaam. Maybe '
+12:27:44     ✓ Row 109: 'Because of His displeasure, God sent His angel to '
+12:27:44     ✓ Row 110: '%%ITALIC%%Second, we see that God uses unconventio'
+12:27:44   [BATCH 111–115/154]
+12:27:57     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:27:57     ✓ Row 111: '%%ITALIC%%Third, we see that a disobedient person '
+12:27:57     ⮕ Missed: the harlot
+12:27:57     ✓ Row 112: 'God spoke to Moses about appeasing His anger. Mose'
+12:27:57     ✓ Row 113: 'What does all of this have to do with Balaam? We l'
+12:27:57     ✓ Row 114: 'Joshua 13:22 is a reminder about the temptation to'
+12:27:57     ✓ Row 115: 'The Israelites were camped in the plains of Moab, '
+12:27:57   [BATCH 116–120/154]
+12:28:09     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:28:09     ✓ Row 116: 'Joshua 13:22 is a reminder to us as well. Each day'
+12:28:09     ✓ Row 117: '%%BOLD%%[1}The Less Interesting Parts of the Bible'
+12:28:09     ✓ Row 118: 'Not many students of the Bible would say, “One of '
+12:28:09     ✓ Row 119: 'Some portions of the Scriptures are complicated, a'
+12:28:09     ✓ Row 120: '%%ITALIC%%These sections of the Scriptures train u'
+12:28:09   [BATCH 121–125/154]
+12:28:22     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:28:22     ✓ Row 121: 'Here are some questions to be considered before st'
+12:28:22     ✓ Row 122: '%%ITALIC%%These Scriptures train us to see the det'
+12:28:22     ✓ Row 123: 'Even in more modern translations, the smaller deta'
+12:28:22     ✓ Row 124: 'These lists of cities may seem confusing to read. '
+12:28:22     ✓ Row 125: '%%ITALIC%%Studying these details trains us to see '
+12:28:22   [BATCH 126–130/154]
+12:28:32     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:28:32     ✓ Row 126: 'Two out of three of God’s great promises to His pe'
+12:28:32     ✓ Row 127: 'The following words of Paul apply to every word of'
+12:28:32     ⮕ Missed: Daniel
+12:28:32     ✓ Row 128: 'All Scripture is inspired by God and profitable fo'
+12:28:32     ⮕ Missed: righteousness, training in righteousness
+12:28:32     ✓ Row 129: 'We should study difficult texts in order to unders'
+12:28:32     ✓ Row 130: '%%BOLD%%In heritance Fit for a Priest (13:14, 33)%'
+12:28:32   [BATCH 131–135/154]
+12:28:43     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:28:43     ✓ Row 131: 'When the Promised Land was divided up, it was sect'
+12:28:43     ⮕ Missed: the promised land
+12:28:43     ✓ Row 132: 'The answer is given in Joshua 13:14, 33: The tribe'
+12:28:43     ✓ Row 133: 'What did the tribe of Levi receive if they did not'
+12:28:43     ✓ Row 134: '%%ITALIC%%God was the Levites’ in heritance.%%/ITA'
+12:28:43     ✓ Row 135: 'While this may, at first glance, seem unfair, it r'
+12:28:43   [BATCH 136–140/154]
+12:28:51     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:28:51     ✓ Row 136: 'The Levites were called to serve God in a special '
+12:28:51     ✓ Row 137: '%%ITALIC%%God is our inheritance.%%/ITALIC%% Today'
+12:28:51     ✓ Row 138: 'But you are a chosen race, a royal priesthood, a h'
+12:28:51     ⮕ Missed: priesthood
+12:28:51     ✓ Row 139: 'Beloved, I urge you as aliens and strangers to abs'
+12:28:51     ⮕ Missed: good deeds, Gentile
+12:28:51     ✓ Row 140: 'As a “royal priesthood,” we are not to focus on ea'
+12:28:51   [BATCH 141–145/154]
+12:29:03     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:29:03     ✓ Row 141: 'Do not store up for yourselves treasures on earth,'
+12:29:03     ✓ Row 142: 'Jesus was not saying that having money was inheren'
+12:29:03     ⮕ Missed: love of money
+12:29:03     ✓ Row 143: 'We are called to be priests. We must be God’s repr'
+12:29:03     ✓ Row 144: '%%BOLD%%“Advanced in Years” (13:1)%%/BOLD%%'
+12:29:03     ✓ Row 145: 'Now Joshua was old and advanced in years when the '
+12:29:03   [BATCH 146–150/154]
+12:29:18     💾 Cache HIT  — 13,944 prompt tokens read from cache
+12:29:18     ✓ Row 146: 'Life just goes one way: forward to the last. In th'
+12:29:18     ⮕ Missed: the promised land
+12:29:18     ✓ Row 147: '%%ITALIC%%The Inward Look: The Challenge of Age. %'
+12:29:18     ✓ Row 148: '%%ITALIC%%The Heavenward Look: The Challenge of As'
+12:29:18     ⮕ Missed: in the presence of many witnesses, able to teach
+12:29:18     ✓ Row 149: 'Of necessity, the final years move toward delegati'
+12:29:18     ✓ Row 150: '%%ITALIC%%The Forward Look: The Challenge of Alloc'
+12:29:18   [BATCH 151–154/154]
+12:29:25     💾 Cache MISS — prompt prefix will be cached for next batch
+12:29:26     ✓ Row 151: '%%ITALIC%%The Present Look: The Challenge of Actio'
+12:29:26     ⮕ Missed: Israel
+12:29:26     ✓ Row 152: '[1][2][3][4}123[5]{6]'
+12:29:26     ✓ Row 153: '[1][2][3][4}123[5]{6]'
+12:29:26     ✓ Row 154: '[1][2][3][4}123[5]{6]'
+12:29:26 ✓ Saved: Gujarati_Josh Chapter 13 - source MTT_prompt.docx
+12:29:26 • API usage (OpenAI (GPT), gpt-6-sol): 33 call(s), prompt tokens 477,829 (of them cached 418,320), completion tokens 39,738
+12:29:26 • Total time: 8 min 32 s
+12:29:26 ✓ Translation complete → /Users/kristilamin/University/Labs VS Code/Program MKR/Files/Gujarati_Josh Chapter 13 - source MTT_prompt.docx

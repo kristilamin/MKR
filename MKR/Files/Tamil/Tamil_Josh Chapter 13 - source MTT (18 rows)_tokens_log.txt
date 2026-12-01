@@ -1,0 +1,68 @@
+15:11:23 • Target language : Tamil
+15:11:23 • Prompt file     : Tamil_Prompt.txt
+15:11:23 • Source file     : Josh Chapter 13 - source MTT (18 rows).docx
+15:11:23 • Output          : /Users/kristilamin/University/Labs VS Code/Program MKR/Files/Tamil_Josh Chapter 13 - source MTT (18 rows).docx
+15:11:23 • Glossary mode   : tokens
+15:11:23 • AI provider     : Anthropic (Claude) — model claude-opus-5-5
+15:11:23 • Checking API availability…
+15:11:24   ✓ API reachable — continuing
+15:11:24 • Bible references in source: 2 — main book: Joshua (from file name)
+15:11:24 • Bible verses: 2 link(s) (339/TAOVBSI) → Josh Chapter 13 - source MTT (18 rows)_Tamil_links.txt
+15:11:24 • Building system prompt…
+15:11:24 • Main Bible Book : 'Joshua' — replaced 1 occurrence(s) of '1 Timothy' in prompt
+15:11:24 • Loaded 66 Bible book names from 'Tamil_BibleBooksList.xlsx' (with English lookup columns)
+15:11:24 • Expanded 2 link(s) -> 8 individual verse(s)
+15:11:24 • Fetching 8 Bible verse(s) via HTTP...
+15:11:25   • Headless browser ready
+15:11:25   ✓ JOS.13.1: யோசுவா வயதுசென்று முதிர்ந்தவனானபோது, கர்த்தர் அவனை நோக்கி: ந...
+15:11:26   ✓ JOS.13.2: மீதியாயிருக்கிற தேசம் எவையெனில், எகிப்துக்கு எதிரான சீகோர் ஆ...
+15:11:26   ✓ JOS.13.3: காசா, அஸ்தோத், அஸ்கலோன், காத், எக்ரோன் என்கிற பட்டணங்களிலிரு...
+15:11:27   ✓ JOS.13.4: தெற்கே துவக்கி ஆப்பெக்மட்டும் எமோரியர் எல்லைவரைக்கும் இருக்க...
+15:11:27   ✓ JOS.13.5: கிப்லியரின் நாடும், சூரியோதயப்புறத்தில் எர்மோன் மலையடிவாரத்த...
+15:11:27   ✓ JOS.13.6: லீபனோன் துவக்கி மிஸ்ரபோத்மாயீம் மட்டும் மலைகளில் குடியிருக்க...
+15:11:28   ✓ JOS.13.7: ஆதலால் இந்த தேசத்தை ஒன்பது கோத்திரங்களுக்கும், மனாசேயின் பாத...
+15:11:28   ✓ 1SA.27.8: அங்கேயிருந்து தாவீதும் அவன் மனுஷரும் கெசூரியர் மேலும் கெஸ்ரி...
+15:11:28 • Glossary loaded (bilingual): 238 terms
+15:11:28 • Glossary reference block injected into cached system prompt (~215 tokens)
+15:11:28 • Translating Josh Chapter 13 - source MTT (18 rows).docx…
+15:11:28 • Post-translation fixups: language tag → ta-IN (complex script), font → Arial Unicode MS [cs], complex bold/italic mirroring ON
+15:11:28   ⏭ Skipping (already translated): '%%BOLD%%en_Josh_CST_Chapter 13.docxCAUTION: Do not change se'
+15:11:28   → 19 rows to translate in batches of 6 (language: Tamil)
+15:11:28   [BATCH 1–6/19]
+15:11:58     💾 Cache MISS — 11,280 tokens written to cache
+15:11:58     ✓ Row 1: '%%BOLD%%English%%/BOLD%%'
+15:11:58     ✓ Row 2: '%%BOLD%%Chapter 13%%/BOLD%%'
+15:11:58     ✓ Row 3: 'The dividing of Canaan'
+15:11:58     ✓ Row 4: 'Chapter 12 concludes the second of two sections of'
+15:11:58     ✓ Row 5: 'Chapters 13 through 21 are noteworthy for several '
+15:11:58     ✓ Row 6: 'In terms of subject matter, no more battles are re'
+15:11:58   [BATCH 7–12/19]
+15:12:29     💾 Cache HIT  — 11,280 tokens read from cache
+15:12:29     ✓ Row 7: '[1] David M. Howard, Jr., %%ITALIC%%Joshua,%%/ITAL'
+15:12:29     ⮕ Missed: Joshua, David
+15:12:29     ✓ Row 8: 'The details of Israel’s in heritance are themselve'
+15:12:29     ✓ Row 9: '[1] Thomas V. Brisco, %%ITALIC%%Holman Bible Atlas'
+15:12:29     ⮕ Missed: Bible
+15:12:29     ✓ Row 10: '[1] James Burton Coffman, %%ITALIC%%Joshua %%/ITAL'
+15:12:29     ⮕ Missed: Joshua, Christian
+15:12:29     ✓ Row 11: 'Critics do not accept these lists as having origin'
+15:12:29     ✓ Row 12: 'This incompleteness, particularly in the territori'
+15:12:29     ⮕ Missed: Canaanite, Israelite
+15:12:29   [BATCH 13–18/19]
+15:12:53     💾 Cache HIT  — 11,280 tokens read from cache
+15:12:53     ✓ Row 13: '[1] C. F. Keil and F. Delitzsch, %%ITALIC%%Comment'
+15:12:53     ⮕ Missed: Joshua, Old Testament, Samuel
+15:12:53     ✓ Row 14: '%%BOLD%%JOSHUA’S COMMISSION TO DIVIDE THE LAND (13'
+15:12:53     ✓ Row 15: 'Joshua 13:1–7 emphasizes that “God \\[is] the great'
+15:12:53     ⮕ Missed: Canaanite
+15:12:53     ✓ Row 16: '[1] Howard, 292.'
+15:12:53     ✓ Row 17: '%%BOLD%%God’s Instructions Concerning the Land Sti'
+15:12:53     ✓ Row 18: '%%BOLD%%%%SUPER%%1%%/SUPER%%%%/BOLD%%%%BOLD%%Now J'
+15:12:53     ⮕ Missed: Canaanite
+15:12:53   [BATCH 19–19/19]
+15:13:22     💾 Cache HIT  — 11,280 tokens read from cache
+15:13:22     ✓ Row 19: '%%BOLD%%[1}Verses 1–3. %%/BOLD%%{2]Reference to Jo'
+15:13:22 ✓ Saved: Tamil_Josh Chapter 13 - source MTT (18 rows).docx
+15:13:22 • API usage (Anthropic (Claude), claude-opus-5-5): 4 call(s), prompt tokens 50,507 (of them cached 33,840), completion tokens 12,544
+15:13:22 • Total time: 1 min 59 s
+15:13:22 ✓ Translation complete → /Users/kristilamin/University/Labs VS Code/Program MKR/Files/Tamil_Josh Chapter 13 - source MTT (18 rows).docx
